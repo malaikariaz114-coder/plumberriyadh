@@ -216,6 +216,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 }
 @media (min-width:681px){footer{padding-bottom:28px}footer .wrap{justify-content:center;gap:8px 40px}}
 @media (max-width:680px){footer .wrap{justify-content:center;gap:10px}footer .wrap>div{width:100%;text-align:center}}
+@media (min-width:961px){footer .wrap{column-gap:0}footer .cr::before{content:"|";margin:0 14px}}
+@media (min-width:681px) and (max-width:960px){footer .wrap>div{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -415,7 +417,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap">
     <p dir="rtl" style="width:100%;text-align:center;font-size:16px">نحن جهة صيانة مستقلة، ولسنا وكيلاً أو مركز صيانة معتمداً لأي شركة مصنّعة.</p>
     <div><b class="js-brand">سباك الرياض</b> – خدمات السباكة وكشف التسربات في الرياض</div>
-    <div>© <span id="yr"></span> جميع الحقوق محفوظة · <a href="/privacy-policy" style="text-decoration:underline">سياسة الخصوصية</a></div>
+    <div class="cr">© <span id="yr"></span> جميع الحقوق محفوظة &nbsp;|&nbsp; <a href="/privacy-policy" style="text-decoration:underline">سياسة الخصوصية</a></div>
   </div>
 </footer>
 
